@@ -1,96 +1,471 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#24133f">
-<title>Our First Month ✨</title>
+<title>Our First Month 💜</title>
+
 <style>
-:root{--night:#170f2c;--plum:#2a1947;--lav:#c9a9ff;--gold:#ffd98a;--cream:#fff8ee;--muted:#d8cbe8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--night);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 0%,#56367555,transparent 55%),radial-gradient(ellipse at 90% 80%,#32245b55,transparent 45%);z-index:-2}
-.stars{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}.star{position:absolute;width:3px;height:3px;background:#fff5d6;border-radius:50%;box-shadow:0 0 9px #fff2c4;animation:twinkle 3s infinite alternate}
-@keyframes twinkle{from{opacity:.2;transform:scale(.7)}to{opacity:1;transform:scale(1.35)}}
-header{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:50px 22px;position:relative}
-.hero{max-width:760px}.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font:12px Arial,sans-serif}
-h1{font-size:clamp(3rem,10vw,6.5rem);font-weight:400;line-height:.98;margin:22px 0;color:#fff5e8;text-shadow:0 0 30px #c99bff55}
-h1 span{display:block;color:var(--lav);font-style:italic;font-size:.72em;margin-top:12px}
-.subtitle{font-size:clamp(1rem,3vw,1.25rem);line-height:1.7;color:var(--muted);max-width:540px;margin:25px auto 32px}
-button,.button{border:1px solid #f5d89a88;background:linear-gradient(135deg,#7751a1,#49336d);color:white;border-radius:999px;padding:14px 25px;font:15px Arial,sans-serif;letter-spacing:.04em;cursor:pointer;box-shadow:0 8px 30px #0004;transition:.2s}
-button:hover,.button:hover{transform:translateY(-2px);box-shadow:0 12px 35px #c49aff33}
-.scrollhint{position:absolute;bottom:24px;left:0;right:0;color:#cbb8e0;font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
-main{max-width:980px;margin:auto;padding:0 22px 90px}.section{padding:80px 0 30px}.section-head{text-align:center;margin-bottom:34px}.section-head .eyebrow{margin-bottom:12px}.section h2{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:400;margin:0 0 12px}.section-intro{color:var(--muted);line-height:1.7;max-width:590px;margin:0 auto}
-.memory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.memory{background:#ffffff0b;border:1px solid #d9c2ff24;border-radius:20px;padding:14px;backdrop-filter:blur(8px)}
-.photo{aspect-ratio:4/3;border-radius:13px;background:linear-gradient(135deg,#594274,#2a1c43);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;color:#eadcff;text-align:center;padding:15px}
-.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo .placeholder{font:13px Arial,sans-serif;line-height:1.6;z-index:1}.photo input{position:absolute;inset:0;opacity:0;cursor:pointer;z-index:2}
-.memory h3{font-size:1.35rem;font-weight:400;margin:17px 4px 7px;color:#ffe6b4}.memory p{font:14px/1.65 Arial,sans-serif;color:var(--muted);margin:0 4px 8px}
-.letter-wrap{max-width:740px;margin:auto;background:linear-gradient(145deg,#fff9ee,#f4e8d9);color:#3d2a4c;border-radius:22px;padding:clamp(25px,6vw,55px);box-shadow:0 20px 70px #0005;position:relative}
-.letter-wrap:before{content:"✦";position:absolute;right:25px;top:18px;color:#b58b57;font-size:25px}
-.letter-wrap h3{font-size:2rem;font-weight:400;margin:0 0 22px;color:#6d4b80}.letter-wrap p{font-size:1.1rem;line-height:1.9;margin:0 0 17px}.signature{font-style:italic;color:#805b91;font-size:1.3rem;margin-top:25px}
-.surprise{text-align:center;padding:65px 20px 85px;border-radius:28px;background:radial-gradient(ellipse at center,#533b72,#25173e 70%);border:1px solid #e7c98933;overflow:hidden;position:relative}
-.surprise h2{font-size:clamp(2.4rem,7vw,4rem)}.surprise p{max-width:560px;margin:0 auto 26px;color:var(--muted);line-height:1.7}
-#lanternStage{height:220px;position:relative;overflow:hidden;margin:0 auto 15px;max-width:650px}
-.lantern{position:absolute;bottom:-80px;width:35px;height:48px;border-radius:48% 48% 42% 42%;background:linear-gradient(90deg,#f3a94b,#fff0a4,#e68b37);box-shadow:0 0 25px #ffcf69,0 0 60px #ffb64a88;opacity:0}
-.lantern:after{content:"";position:absolute;left:8px;right:8px;bottom:5px;height:7px;border-radius:50%;background:#a95e31}
-#lanternStage.rise .lantern{animation:rise 7s ease-out forwards}
-@keyframes rise{0%{transform:translateY(0) rotate(-5deg);opacity:0}12%{opacity:1}100%{transform:translateY(-300px) rotate(8deg);opacity:0}}
-.final-note{display:none;font-size:clamp(1.4rem,4vw,2rem);line-height:1.5;color:#ffe7b1;font-style:italic;margin:22px auto 0;max-width:600px}.final-note.show{display:block;animation:fade .9s ease both}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-footer{text-align:center;padding:20px;color:#bba9ce;font:12px Arial,sans-serif;letter-spacing:.08em}
-@media(max-width:620px){.memory-grid{grid-template-columns:1fr}.section{padding-top:65px}.memory{padding:12px}.photo{aspect-ratio:16/10}}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #170f2c;
+  color: #fff8ee;
+  font-family: Georgia, serif;
+  overflow-x: hidden;
+}
+
+body:before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at top, #56367555, transparent 60%);
+  z-index: -1;
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.star {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 0 10px white;
+  animation: twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: .2; }
+  to { opacity: 1; }
+}
+
+header {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 25px;
+}
+
+.hero {
+  max-width: 750px;
+}
+
+.eyebrow {
+  color: #ffd98a;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font: 12px Arial, sans-serif;
+}
+
+h1 {
+  font-size: clamp(48px, 10vw, 90px);
+  font-weight: normal;
+  margin: 25px 0;
+}
+
+h1 span {
+  display: block;
+  color: #c9a9ff;
+  font-style: italic;
+  font-size: .65em;
+  margin-top: 15px;
+}
+
+.subtitle {
+  color: #d8cbe8;
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+button {
+  border: 1px solid #f5d89a;
+  background: linear-gradient(135deg,#7751a1,#49336d);
+  color: white;
+  border-radius: 30px;
+  padding: 15px 28px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+main {
+  max-width: 950px;
+  margin: auto;
+  padding: 20px;
+}
+
+.section {
+  padding: 75px 0;
+}
+
+.section-head {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+h2 {
+  font-size: clamp(35px, 7vw, 55px);
+  font-weight: normal;
+}
+
+.section-intro {
+  color: #d8cbe8;
+  line-height: 1.7;
+}
+
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.memory {
+  background: #ffffff0b;
+  border: 1px solid #d9c2ff33;
+  border-radius: 20px;
+  padding: 14px;
+}
+
+.memory img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+}
+
+.memory h3 {
+  color: #ffe6b4;
+  font-weight: normal;
+  font-size: 23px;
+  margin: 18px 5px 8px;
+}
+
+.memory p {
+  color: #d8cbe8;
+  line-height: 1.6;
+  font: 14px/1.7 Arial, sans-serif;
+  margin: 5px;
+}
+
+.letter {
+  background: #fff8ee;
+  color: #3d2a4c;
+  border-radius: 22px;
+  padding: clamp(25px, 6vw, 55px);
+  line-height: 1.9;
+  font-size: 17px;
+}
+
+.letter h3 {
+  color: #805b91;
+  font-size: 30px;
+  font-weight: normal;
+}
+
+.signature {
+  color: #805b91;
+  font-style: italic;
+  font-size: 21px;
+  margin-top: 25px;
+}
+
+.surprise {
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 25px;
+  background: radial-gradient(ellipse at center,#533b72,#25173e);
+  overflow: hidden;
+}
+
+#lanterns {
+  height: 230px;
+  position: relative;
+  overflow: hidden;
+}
+
+.lantern {
+  position: absolute;
+  bottom: -60px;
+  width: 35px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(90deg,#f3a94b,#fff0a4,#e68b37);
+  box-shadow: 0 0 30px #ffcf69;
+  opacity: 0;
+}
+
+#lanterns.active .lantern {
+  animation: rise 7s ease-out forwards;
+}
+
+@keyframes rise {
+  0% { transform: translateY(0); opacity: 0; }
+  15% { opacity: 1; }
+  100% { transform: translateY(-320px); opacity: 0; }
+}
+
+#finalMessage {
+  display: none;
+  color: #ffe7b1;
+  font-size: 24px;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #bba9ce;
+  font: 12px Arial, sans-serif;
+}
+
+@media(max-width:620px) {
+  .memory-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 55px 0;
+  }
+}
 </style>
 </head>
+
 <body>
+
 <div class="stars" id="stars"></div>
+
 <header>
- <div class="hero">
-  <div class="eyebrow">December 6, 2026 · our first month</div>
-  <h1>Our First Month<span>and the beginning of us</span></h1>
-  <p class="subtitle">A little something for my favorite girl. A few memories, a few words from my heart, and one tiny reminder of how happy I am that I get to call you mine.</p>
-  <button onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">Open your surprise ✨</button>
- </div>
- <div class="scrollhint">made with love · scroll down</div>
+  <div class="hero">
+    <div class="eyebrow">December 6, 2026</div>
+
+    <h1>
+      Our First Month
+      <span>and the beginning of us</span>
+    </h1>
+
+    <p class="subtitle">
+      A little something for my favorite girl.
+      A few memories, a few words from my heart,
+      and one little reminder of how happy I am
+      that I get to call you mine.
+    </p>
+
+    <button onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">
+      Open your surprise ✨
+    </button>
+  </div>
 </header>
+
 <main>
- <section class="section" id="memories">
-  <div class="section-head"><div class="eyebrow">little moments, big feelings</div><h2>Our memories</h2><p class="section-intro">Some of my favorite moments with you. Tap any photo space to add one of your pictures before you publish this page.</p></div>
+
+<section class="section" id="memories">
+
+  <div class="section-head">
+    <div class="eyebrow">Little moments, big feelings</div>
+    <h2>Our Memories</h2>
+    <p class="section-intro">
+      Some of my favorite moments with you.
+      And so many more still waiting to happen.
+    </p>
+  </div>
+
   <div class="memory-grid">
-   <article class="memory"><label class="photo"><span class="placeholder">Add a photo from a favorite date<br><small>tap to choose a picture</small></span><input type="file" accept="image/*" aria-label="Choose photo for our date" onchange="preview(this)"></label><h3>One of our first adventures</h3><p>Every little chance to spend time with you has become something I look forward to.</p></article>
-   <article class="memory"><label class="photo"><span class="placeholder">Add a photo of us<br><small>tap to choose a picture</small></span><input type="file" accept="image/*" aria-label="Choose photo of us" onchange="preview(this)"></label><h3>Our riverwalk moment</h3><p>Walking together, holding your hand, and wishing the moment could last a little longer.</p></article>
-   <article class="memory"><label class="photo"><span class="placeholder">Add a silly or candid picture<br><small>tap to choose a picture</small></span><input type="file" accept="image/*" aria-label="Choose candid photo" onchange="preview(this)"></label><h3>The little things</h3><p>The laughs, the teasing, and all the tiny moments that make being with you feel so special.</p></article>
-   <article class="memory"><label class="photo"><span class="placeholder">Add one more favorite memory<br><small>tap to choose a picture</small></span><input type="file" accept="image/*" aria-label="Choose favorite memory photo" onchange="preview(this)"></label><h3>More memories to come</h3><p>This is only the beginning. I can't wait to keep making memories with you.</p></article>
+
+    <article class="memory">
+      <img src="photos/date1.jpg" alt="One of our first dates">
+      <h3>One of our first adventures</h3>
+      <p>
+        Every little chance to spend time with you
+        has become something I look forward to.
+      </p>
+    </article>
+
+    <article class="memory">
+      <img src="photos/riverwalk.jpg" alt="Our riverwalk memory">
+      <h3>Our riverwalk moment</h3>
+      <p>
+        Walking together, holding your hand,
+        and wishing the moment could last longer.
+      </p>
+    </article>
+
+    <article class="memory">
+      <img src="photos/candid.jpg" alt="A favorite candid memory">
+      <h3>The little things</h3>
+      <p>
+        The laughs, the teasing, and all the tiny
+        moments that make being with you special.
+      </p>
+    </article>
+
+    <article class="memory">
+      <img src="photos/favorite.jpg" alt="Our favorite picture">
+      <h3>More memories to come</h3>
+      <p>
+        This is only the beginning.
+        I can't wait to keep making memories with you.
+      </p>
+    </article>
+
   </div>
- </section>
- <section class="section" id="letter">
-  <div class="section-head"><div class="eyebrow">from my heart to yours</div><h2>A little letter</h2></div>
-  <div class="letter-wrap">
-   <h3>To my Surina,</h3>
-   <p>Happy one month, beautiful.</p>
-   <p>It’s kind of crazy how much happiness one person can bring into your life in such a short amount of time. These past few weeks have given me so many little moments that I keep thinking about, and I wouldn't trade any of them.</p>
-   <p>I love getting to spend time with you, making you smile, holding your hand, listening to you talk, and just being close to you. Even the simplest moments feel special because they're with you. You make ordinary days feel a little brighter, and I'm so grateful that we found each other.</p>
-   <p>I hope you always feel comfortable being yourself with me. You never have to be perfect, have everything figured out, or worry about getting everything right. I want to keep learning about you, showing up for you, and building something that makes us both happy—one day and one memory at a time.</p>
-   <p>This is only our first month, and I’m already so excited for everything still ahead of us: more dates, more laughs, more little adventures, and more moments that become our favorites.</p>
-   <p>Thank you for being you, and for choosing me too. If I could go back and do this first month all over again, I'd still choose you every single time.</p>
-   <div class="signature">Always yours,<br>Ohm 💜</div>
+</section>
+
+<section class="section">
+
+  <div class="section-head">
+    <div class="eyebrow">From my heart to yours</div>
+    <h2>A Little Letter</h2>
   </div>
- </section>
- <section class="section" id="surprise">
+
+  <div class="letter">
+
+    <h3>To my Surina,</h3>
+
+    <p>Happy one month, beautiful.</p>
+
+    <p>
+      It's kind of crazy how much happiness one person
+      can bring into your life in such a short amount
+      of time. These past few weeks have given me so
+      many little moments that I keep thinking about,
+      and I wouldn't trade any of them.
+    </p>
+
+    <p>
+      I love getting to spend time with you, making
+      you smile, holding your hand, listening to you
+      talk, and just being close to you. Even the
+      simplest moments feel special because they're
+      with you. You make ordinary days feel a little
+      brighter, and I'm so grateful that we found
+      each other.
+    </p>
+
+    <p>
+      I hope you always feel comfortable being yourself
+      with me. You never have to be perfect, have
+      everything figured out, or worry about getting
+      everything right. I want to keep learning about
+      you, showing up for you, and building something
+      that makes us both happy, one day and one memory
+      at a time.
+    </p>
+
+    <p>
+      This is only our first month, and I'm already
+      so excited for everything still ahead of us:
+      more dates, more laughs, more little adventures,
+      and more moments that become our favorites.
+    </p>
+
+    <p>
+      Thank you for being you, and for choosing me too.
+      If I could go back and do this first month all
+      over again, I'd still choose you every single time.
+    </p>
+
+    <div class="signature">
+      Always yours,<br>
+      Ohm 💜
+    </div>
+
+  </div>
+</section>
+
+<section class="section">
+
   <div class="surprise">
-   <div class="eyebrow">one last little thing</div>
-   <h2>Make a wish ✨</h2>
-   <p>Because every good Tangled moment deserves a sky full of lanterns. Tap below and let a little piece of our story light up.</p>
-   <div id="lanternStage" aria-hidden="true"></div>
-   <button id="wishButton" onclick="releaseLanterns()">Release the lanterns 💫</button>
-   <div class="final-note" id="finalNote">If I could choose all over again, I'd still choose you. Happy one month, my love. Here's to all the chapters we haven't written yet. 💜</div>
+
+    <div class="eyebrow">One last little thing</div>
+
+    <h2>Make a Wish ✨</h2>
+
+    <p>
+      Because every good Tangled moment deserves
+      a sky full of lanterns.
+      Tap below and let a little piece of our story
+      light up.
+    </p>
+
+    <div id="lanterns"></div>
+
+    <button onclick="releaseLanterns()">
+      Release the lanterns 💫
+    </button>
+
+    <div id="finalMessage">
+      If I could choose all over again,
+      I'd still choose you.
+
+      Happy one month, my love.
+      Here's to all the chapters we haven't written yet. 💜
+    </div>
+
   </div>
- </section>
+</section>
+
 </main>
-<footer>made just for Surina · 12.06.2026 · our story is just getting started</footer>
+
+<footer>
+  Made just for Surina · 12.06.2026 ·
+  Our story is just getting started
+</footer>
+
 <script>
-const starBox=document.getElementById('stars');
-for(let i=0;i<75;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*3)+'s';s.style.opacity=Math.random();starBox.appendChild(s)}
-function preview(input){const file=input.files&&input.files[0];if(!file)return;const url=URL.createObjectURL(file);const holder=input.parentElement;let img=holder.querySelector('img');if(!img){img=document.createElement('img');holder.appendChild(img)}img.src=url;holder.querySelector('.placeholder').style.display='none'}
-function releaseLanterns(){const stage=document.getElementById('lanternStage');stage.innerHTML='';for(let i=0;i<13;i++){let l=document.createElement('div');l.className='lantern';l.style.left=(5+Math.random()*88)+'%';l.style.animationDelay=(Math.random()*2.2)+'s';l.style.transform='scale('+(0.65+Math.random()*.8)+')';stage.appendChild(l)}stage.classList.remove('rise');void stage.offsetWidth;stage.classList.add('rise');document.getElementById('finalNote').classList.add('show');document.getElementById('wishButton').textContent='Make another wish ✨'}
+const starBox = document.getElementById("stars");
+
+for(let i=0; i<75; i++){
+  const star = document.createElement("i");
+  star.className = "star";
+  star.style.left = Math.random()*100 + "%";
+  star.style.top = Math.random()*100 + "%";
+  star.style.animationDelay = Math.random()*3 + "s";
+  starBox.appendChild(star);
+}
+
+function releaseLanterns(){
+
+  const stage = document.getElementById("lanterns");
+
+  stage.innerHTML = "";
+
+  for(let i=0; i<15; i++){
+
+    const lantern = document.createElement("div");
+
+    lantern.className = "lantern";
+
+    lantern.style.left = (5+Math.random()*90)+"%";
+
+    lantern.style.animationDelay = Math.random()*2+"s";
+
+    stage.appendChild(lantern);
+  }
+
+  stage.classList.remove("active");
+
+  void stage.offsetWidth;
+
+  stage.classList.add("active");
+
+  document.getElementById("finalMessage").style.display = "block";
+}
 </script>
+
 </body>
 </html>
